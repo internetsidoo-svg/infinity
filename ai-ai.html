@@ -1,0 +1,503 @@
+<!DOCTYPE html>
+<html>
+<head>
+	<meta http-equiv="content-type" content="text/html; charset=utf-8"/>
+	<title></title>
+	<meta name="generator" content="LibreOffice 25.2.5.2 (Windows)"/>
+	<meta name="created" content="00:00:00"/>
+	<meta name="changed" content="00:00:00"/>
+	<style type="text/css">
+		@page { size: 8.27in 11.69in; margin: 0.79in }
+		p { line-height: 115%; margin-bottom: 0.1in; background: transparent }
+		pre { background: transparent }
+		pre.western { font-family: "Liberation Mono", monospace; font-size: 10pt }
+		pre.cjk { font-size: 10pt; font-family: "NSimSun", monospace }
+		pre.ctl { font-family: "Liberation Mono", monospace; font-size: 10pt }
+	</style>
+</head>
+<body lang="en-US" link="#000080" vlink="#800000" dir="ltr"><pre class="western">&lt;!DOCTYPE html&gt;
+&lt;html lang=&quot;en&quot;&gt;
+&lt;head&gt;
+    &lt;meta charset=&quot;UTF-8&quot;&gt;
+    &lt;meta name=&quot;viewport&quot; content=&quot;width=device-width, initial-scale=1.0&quot;&gt;
+    &lt;title&gt;Immortality Token (IMT) - Revolutionizing Healthcare&lt;/title&gt;
+    &lt;style&gt;
+        /* General Styles */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Roboto', sans-serif;
+        }
+        body {
+            background: #001F3F;
+            color: #CCCCCC;
+            line-height: 1.6;
+            overflow-x: hidden;
+        }
+
+        /* Header */
+        header {
+            background: linear-gradient(to bottom, #001F3F, #000);
+            padding: 20px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            position: fixed;
+            width: 100%;
+            z-index: 1000;
+        }
+        .logo {
+            color: #FFFFFF;
+            font-size: 24px;
+            font-weight: bold;
+        }
+        nav ul {
+            list-style: none;
+            display: flex;
+        }
+        nav ul li {
+            margin-left: 20px;
+        }
+        nav ul li a {
+            color: #FFFFFF;
+            text-decoration: none;
+            font-size: 16px;
+        }
+        nav ul li a:hover {
+            color: #00FF99;
+            text-decoration: underline;
+        }
+        .menu-toggle {
+            display: none;
+            color: #FFFFFF;
+            font-size: 24px;
+            cursor: pointer;
+        }
+
+        /* Hero Section */
+        .hero {
+            height: 100vh;
+            background: url('https://via.placeholder.com/1920x1080') no-repeat center center/cover;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            text-align: center;
+            color: #FFFFFF;
+        }
+        .hero h1 {
+            font-size: 48px;
+            margin-bottom: 20px;
+        }
+        .hero p {
+            font-size: 24px;
+            margin-bottom: 30px;
+        }
+        .cta-button {
+            background: #FF6600;
+            color: #FFFFFF;
+            padding: 15px 30px;
+            text-decoration: none;
+            font-size: 18px;
+            border-radius: 5px;
+            transition: transform 0.3s, box-shadow 0.3s;
+        }
+        .cta-button:hover {
+            transform: scale(1.1);
+            box-shadow: 0 0 10px #FF6600;
+        }
+
+        /* About Section */
+        .about {
+            padding: 50px 20px;
+            background: #001F3F;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+        .about-text h2 {
+            color: #00FF99;
+            font-size: 32px;
+            margin-bottom: 20px;
+        }
+        .about-text p {
+            max-width: 500px;
+        }
+        .about-image {
+            max-width: 500px;
+        }
+        .about-image img {
+            width: 100%;
+            border-radius: 10px;
+        }
+
+        /* Token Utility Section */
+        .token-utility {
+            padding: 50px 20px;
+            background: #001F3F;
+            text-align: center;
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+        .token-utility h2 {
+            color: #00FF99;
+            font-size: 32px;
+            margin-bottom: 40px;
+        }
+        .utility-cards {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 20px;
+        }
+        .card {
+            background: #FFFFFF;
+            color: #001F3F;
+            padding: 20px;
+            border: 2px solid #001F3F;
+            border-radius: 10px;
+            transition: transform 0.3s, border-color 0.3s;
+        }
+        .card:hover {
+            transform: translateY(-10px);
+            border-color: #FF6600;
+        }
+        .card i {
+            color: #00FF99;
+            font-size: 24px;
+            margin-bottom: 10px;
+        }
+        .card h3 {
+            color: #001F3F;
+            font-size: 20px;
+            margin-bottom: 10px;
+        }
+        .card p {
+            color: #333;
+        }
+
+        /* Roadmap Section */
+        .roadmap {
+            padding: 50px 20px;
+            background: #001F3F;
+            text-align: center;
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+        .roadmap h2 {
+            color: #00FF99;
+            font-size: 32px;
+            margin-bottom: 40px;
+        }
+        .timeline {
+            display: flex;
+            justify-content: space-between;
+            position: relative;
+        }
+        .timeline::before {
+            content: '';
+            position: absolute;
+            top: 50%;
+            left: 0;
+            width: 100%;
+            height: 2px;
+            background: #00FF99;
+            z-index: 1;
+        }
+        .milestone {
+            position: relative;
+            z-index: 2;
+            background: #FFFFFF;
+            color: #001F3F;
+            padding: 10px;
+            border-radius: 50%;
+            width: 40px;
+            height: 40px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            transition: opacity 0.5s;
+        }
+        .milestone.visible {
+            opacity: 1;
+        }
+        .milestone p {
+            font-size: 14px;
+            position: absolute;
+            top: -40px;
+            left: 50%;
+            transform: translateX(-50%);
+            white-space: nowrap;
+        }
+
+        /* Team Section */
+        .team {
+            padding: 50px 20px;
+            background: #001F3F;
+            text-align: center;
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+        .team h2 {
+            color: #00FF99;
+            font-size: 32px;
+            margin-bottom: 40px;
+        }
+        .team-cards {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 20px;
+        }
+        .team-card {
+            background: #FFFFFF;
+            color: #001F3F;
+            padding: 20px;
+            border-radius: 10px;
+            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+        }
+        .team-card img {
+            width: 100px;
+            height: 100px;
+            border-radius: 50%;
+            margin-bottom: 10px;
+        }
+        .team-card h3 {
+            color: #001F3F;
+            font-size: 18px;
+        }
+        .team-card p {
+            color: #333;
+            font-size: 14px;
+        }
+
+        /* Call to Action Section */
+        .cta-section {
+            padding: 50px 20px;
+            background: #4B0082;
+            text-align: center;
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+        .cta-section h2 {
+            color: #FFFFFF;
+            font-size: 32px;
+            margin-bottom: 20px;
+        }
+        .cta-section p {
+            color: #FFFFFF;
+            margin-bottom: 30px;
+        }
+        .cta-buttons a {
+            background: #FF6600;
+            color: #FFFFFF;
+            padding: 15px 30px;
+            text-decoration: none;
+            font-size: 18px;
+            border-radius: 5px;
+            margin: 0 10px;
+            transition: transform 0.3s, box-shadow 0.3s;
+        }
+        .cta-buttons a:hover {
+            transform: scale(1.1);
+            box-shadow: 0 0 10px #FF6600;
+        }
+
+        /* Footer */
+        footer {
+            background: #001F3F;
+            padding: 20px;
+            text-align: center;
+        }
+        footer a {
+            color: #CCCCCC;
+            text-decoration: none;
+            margin: 0 10px;
+        }
+        footer a:hover {
+            color: #FF6600;
+        }
+        .social-icons a {
+            margin: 0 10px;
+            font-size: 20px;
+        }
+
+        /* Responsive Design */
+        @media (max-width: 768px) {
+            .menu-toggle {
+                display: block;
+            }
+            nav ul {
+                display: none;
+                position: absolute;
+                top: 60px;
+                left: 0;
+                width: 100%;
+                background: #001F3F;
+                flex-direction: column;
+            }
+            nav ul.active {
+                display: flex;
+            }
+            nav ul li {
+                margin: 10px 0;
+                text-align: center;
+            }
+            .about, .token-utility, .roadmap, .team, .cta-section {
+                flex-direction: column;
+                text-align: center;
+            }
+            .utility-cards {
+                grid-template-columns: 1fr;
+            }
+            .team-cards {
+                grid-template-columns: 1fr;
+            }
+            .timeline {
+                flex-direction: column;
+                align-items: center;
+            }
+            .timeline::before {
+                width: 2px;
+                height: 100%;
+                top: 0;
+                left: 50%;
+            }
+            .milestone {
+                margin: 20px 0;
+            }
+        }
+
+        /* Animation for Roadmap */
+        .milestone {
+            opacity: 0;
+        }
+        .milestone.in-view {
+            opacity: 1;
+        }
+    &lt;/style&gt;
+&lt;/head&gt;
+&lt;body&gt;
+    &lt;header&gt;
+        &lt;div class=&quot;logo&quot;&gt;ImmortalityAI&lt;/div&gt;
+        &lt;nav&gt;
+            &lt;div class=&quot;menu-toggle&quot;&gt;â˜°&lt;/div&gt;
+            &lt;ul&gt;
+                &lt;li&gt;&lt;a href=&quot;#home&quot;&gt;Home&lt;/a&gt;&lt;/li&gt;
+                &lt;li&gt;&lt;a href=&quot;#about&quot;&gt;About&lt;/a&gt;&lt;/li&gt;
+                &lt;li&gt;&lt;a href=&quot;#token&quot;&gt;Token&lt;/a&gt;&lt;/li&gt;
+                &lt;li&gt;&lt;a href=&quot;#roadmap&quot;&gt;Roadmap&lt;/a&gt;&lt;/li&gt;
+                &lt;li&gt;&lt;a href=&quot;#team&quot;&gt;Team&lt;/a&gt;&lt;/li&gt;
+                &lt;li&gt;&lt;a href=&quot;#contact&quot;&gt;Contact&lt;/a&gt;&lt;/li&gt;
+            &lt;/ul&gt;
+        &lt;/nav&gt;
+    &lt;/header&gt;
+
+    &lt;section class=&quot;hero&quot; id=&quot;home&quot;&gt;
+        &lt;h1&gt;Revolutionizing Healthcare with AI and Blockchain&lt;/h1&gt;
+        &lt;p&gt;Join the movement to cure all diseases by 2100&lt;/p&gt;
+        &lt;a href=&quot;#token-sale&quot; class=&quot;cta-button&quot;&gt;Join the Token Sale&lt;/a&gt;
+    &lt;/section&gt;
+
+    &lt;section class=&quot;about&quot; id=&quot;about&quot;&gt;
+        &lt;div class=&quot;about-text&quot;&gt;
+            &lt;h2&gt;About the Immortality Project&lt;/h2&gt;
+            &lt;p&gt;The Immortality Project is a bold initiative to eliminate all diseases by 2100. Using the speed and security of the XRP Ledger (XRPL) blockchain and advanced AI, weâ€™re developing a platform that redefines healthcare. Our mission is to make health a universal right through a community-driven ecosystem that rewards contribution and ensures transparency.&lt;/p&gt;
+        &lt;/div&gt;
+        &lt;div class=&quot;about-image&quot;&gt;
+            &lt;img src=&quot;https://via.placeholder.com/500x300&quot; alt=&quot;DNA and Blockchain Illustration&quot;&gt;
+        &lt;/div&gt;
+    &lt;/section&gt;
+
+    &lt;section class=&quot;token-utility&quot; id=&quot;token&quot;&gt;
+        &lt;h2&gt;Immortality Token (IMT): Fueling the Future of Healthcare&lt;/h2&gt;
+        &lt;div class=&quot;utility-cards&quot;&gt;
+            &lt;div class=&quot;card&quot;&gt;&lt;i class=&quot;fas fa-lock&quot;&gt;&lt;/i&gt;&lt;h3&gt;Staking&lt;/h3&gt;&lt;p&gt;Earn rewards by staking your tokens.&lt;/p&gt;&lt;/div&gt;
+            &lt;div class=&quot;card&quot;&gt;&lt;i class=&quot;fas fa-vote-yea&quot;&gt;&lt;/i&gt;&lt;h3&gt;Governance&lt;/h3&gt;&lt;p&gt;Vote on key project decisions.&lt;/p&gt;&lt;/div&gt;
+            &lt;div class=&quot;card&quot;&gt;&lt;i class=&quot;fas fa-key&quot;&gt;&lt;/i&gt;&lt;h3&gt;Premium Access&lt;/h3&gt;&lt;p&gt;Unlock exclusive features.&lt;/p&gt;&lt;/div&gt;
+            &lt;div class=&quot;card&quot;&gt;&lt;i class=&quot;fas fa-chart-line&quot;&gt;&lt;/i&gt;&lt;h3&gt;Data Rewards&lt;/h3&gt;&lt;p&gt;Get paid for contributing data.&lt;/p&gt;&lt;/div&gt;
+        &lt;/div&gt;
+        &lt;p&gt;&lt;a href=&quot;#token-sale&quot; class=&quot;cta-button&quot;&gt;Learn More&lt;/a&gt; | &lt;a href=&quot;#token-sale&quot; class=&quot;cta-button&quot;&gt;Join the Sale&lt;/a&gt;&lt;/p&gt;
+    &lt;/section&gt;
+
+    &lt;section class=&quot;roadmap&quot; id=&quot;roadmap&quot;&gt;
+        &lt;h2&gt;Our Journey to Immortality&lt;/h2&gt;
+        &lt;div class=&quot;timeline&quot;&gt;
+            &lt;div class=&quot;milestone&quot;&gt;&lt;p&gt;Phase 1: Finalize whitepaper and team&lt;/p&gt;&lt;/div&gt;
+            &lt;div class=&quot;milestone&quot;&gt;&lt;p&gt;Phase 2: Launch IMT token&lt;/p&gt;&lt;/div&gt;
+            &lt;div class=&quot;milestone&quot;&gt;&lt;p&gt;Phase 3: Develop MVP&lt;/p&gt;&lt;/div&gt;
+            &lt;div class=&quot;milestone&quot;&gt;&lt;p&gt;Phase 4: Expand features&lt;/p&gt;&lt;/div&gt;
+            &lt;div class=&quot;milestone&quot;&gt;&lt;p&gt;Phase 5: Global scaling&lt;/p&gt;&lt;/div&gt;
+            &lt;div class=&quot;milestone&quot;&gt;&lt;p&gt;Phase 6: Quantum integration&lt;/p&gt;&lt;/div&gt;
+        &lt;/div&gt;
+    &lt;/section&gt;
+
+    &lt;section class=&quot;team&quot; id=&quot;team&quot;&gt;
+        &lt;h2&gt;Meet the Visionaries&lt;/h2&gt;
+        &lt;div class=&quot;team-cards&quot;&gt;
+            &lt;div class=&quot;team-card&quot;&gt;
+                &lt;img src=&quot;https://via.placeholder.com/100&quot; alt=&quot;Founder&quot;&gt;
+                &lt;h3&gt;[Founder Name]&lt;/h3&gt;
+                &lt;p&gt;CEO, AI innovator with 10+ years at [Company]&lt;/p&gt;
+            &lt;/div&gt;
+            &lt;div class=&quot;team-card&quot;&gt;
+                &lt;img src=&quot;https://via.placeholder.com/100&quot; alt=&quot;CTO&quot;&gt;
+                &lt;h3&gt;[CTO Name]&lt;/h3&gt;
+                &lt;p&gt;CTO, blockchain expert from [Company]&lt;/p&gt;
+            &lt;/div&gt;
+            &lt;div class=&quot;team-card&quot;&gt;
+                &lt;img src=&quot;https://via.placeholder.com/100&quot; alt=&quot;Advisor&quot;&gt;
+                &lt;h3&gt;[Advisor Name]&lt;/h3&gt;
+                &lt;p&gt;Scientific Advisor, [healthcare/AI] specialist&lt;/p&gt;
+            &lt;/div&gt;
+        &lt;/div&gt;
+    &lt;/section&gt;
+
+    &lt;section class=&quot;cta-section&quot; id=&quot;contact&quot;&gt;
+        &lt;h2&gt;Be Part of the Future&lt;/h2&gt;
+        &lt;p&gt;Invest in the Immortality Token and help build a disease-free world.&lt;/p&gt;
+        &lt;div class=&quot;cta-buttons&quot;&gt;
+            &lt;a href=&quot;#token-sale&quot; class=&quot;cta-button&quot;&gt;Join the Token Sale&lt;/a&gt;
+            &lt;a href=&quot;https://x.com/immortalityai&quot; class=&quot;cta-button&quot;&gt;Follow Us on X&lt;/a&gt;
+        &lt;/div&gt;
+    &lt;/section&gt;
+
+    &lt;footer&gt;
+        &lt;a href=&quot;#privacy&quot;&gt;Privacy Policy&lt;/a&gt; | &lt;a href=&quot;#terms&quot;&gt;Terms of Service&lt;/a&gt; | &lt;a href=&quot;#contact&quot;&gt;Contact Us&lt;/a&gt;
+        &lt;div class=&quot;social-icons&quot;&gt;
+            &lt;a href=&quot;https://x.com&quot;&gt;&lt;i class=&quot;fab fa-x-twitter&quot;&gt;&lt;/i&gt;&lt;/a&gt;
+            &lt;a href=&quot;https://tiktok.com&quot;&gt;&lt;i class=&quot;fab fa-tiktok&quot;&gt;&lt;/i&gt;&lt;/a&gt;
+            &lt;a href=&quot;https://linkedin.com&quot;&gt;&lt;i class=&quot;fab fa-linkedin&quot;&gt;&lt;/i&gt;&lt;/a&gt;
+        &lt;/div&gt;
+    &lt;/footer&gt;
+
+    &lt;script src=&quot;https://kit.fontawesome.com/a076d05399.js&quot;&gt;&lt;/script&gt;
+    &lt;script&gt;
+        // Mobile Menu Toggle
+        document.querySelector('.menu-toggle').addEventListener('click', function() {
+            document.querySelector('nav ul').classList.toggle('active');
+        });
+
+        // Roadmap Animation
+        function checkVisibility() {
+            const milestones = document.querySelectorAll('.milestone');
+            const triggerBottom = window.innerHeight / 5 * 4;
+
+            milestones.forEach(milestone =&gt; {
+                const milestoneTop = milestone.getBoundingClientRect().top;
+                if (milestoneTop &lt; triggerBottom) {
+                    milestone.classList.add('in-view');
+                } else {
+                    milestone.classList.remove('in-view');
+                }
+            });
+        }
+
+        window.addEventListener('scroll', checkVisibility);
+        window.addEventListener('load', checkVisibility);
+    &lt;/script&gt;
+&lt;/body&gt;
+&lt;/html&gt;</pre>
+</body>
+</html>
